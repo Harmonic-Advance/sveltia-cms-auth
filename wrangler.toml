@@ -10,5 +10,9 @@ compatibility_date = "2023-03-24"
 # GITHUB_CLIENT_SECRET is deliberately NOT here. Set it in the dashboard as a
 # *Secret* (not a Variable) — secrets are encrypted and survive deploys.
 [vars]
-ALLOWED_DOMAINS = "royal-waterfall-a636.yuriy-781.workers.dev"
+# The site moved to its own domain on 2026-12-12. The old workers.dev hostname
+# is switched off (workers_dev: false in the site's wrangler.jsonc) and now
+# 404s, so it is not kept as a fallback — a value here that no longer resolves
+# would only make a future failure harder to read.
+ALLOWED_DOMAINS = "talk.org.ua,www.talk.org.ua"
 GITHUB_CLIENT_ID = "Ov23liTaJO81cWmhdGOR"
